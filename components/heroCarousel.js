@@ -10,7 +10,7 @@ import "swiper/css/pagination";
 const slides = [
   { img: "/Images/DBZ.jpg", title: "Dragon Ball Z", info: "291 episodes" },
   { img: "/Images/AOT.jpg", title: "Attack on Titan", info: "4 seasons, 89 episodes" },
-  { img: "/Images/steins-gate.jpg", title: "Steins;Gate", info: "24 episodes" },
+  { img: "/Images/Steins-gate.jpg", title: "Steins;Gate", info: "24 episodes" },
   { img: "/Images/spyxfamly.jpg", title: "Spy x Family", info: "3 seasons, 50 episodes" },
 ];
 
