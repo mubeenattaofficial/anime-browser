@@ -46,34 +46,34 @@ export default function watchlist() {
                                 {/* Remove button, appears on hover */}
                                 <button
                                     aria-label="Remove"
-                                    className="absolute right-1 top-10 cursor-pointer rounded-full bg-black/60 p-2 text-white opacity-0 transition duration-300 hover:bg-red-500 group-hover:opacity-100"
-                                    onClick={() => remove(a.mal_id)}
+                                    className="opacity-100 md:opacity-0 md:group-hover:opacity-100 absolute right-1 top-10 cursor-pointer rounded-full bg-black/60 p-2 text-white transition duration-300 hover:bg-red-500 group-hover:opacity-100"
+                                    onClick={(e) => { e.preventDefault(); remove(a.mal_id); }}
                                 >
-                                    <Trash2 size={16} />
-                                </button>
+                                <Trash2 size={16} />
+                            </button>
                             </div>
-                        ))}
-                    </div>
-                ) : (
-                    <div className="mx-auto mt-10 flex max-w-md flex-col items-center rounded-2xl border border-white/10 bg-[#151521] p-10 text-center">
-                        <div className="rounded-full bg-purple-500/20 p-4">
-                            <Bookmark className="text-purple-300" size={32} />
-                        </div>
-                        <h2 className="mt-4 text-xl font-semibold text-white">
-                            Your watchlist is empty
-                        </h2>
-                        <p className="mt-2 text-sm text-zinc-400">
-                            Save anime from their detail page and they'll show up here.
-                        </p>
-                        <Link
-                            href="/browse"
-                            className="mt-6 rounded-full bg-linear-to-r from-amber-500 to-orange-500 px-6 py-3 font-bold text-black shadow-lg shadow-amber-500/30 transition duration-300 hover:-translate-y-1 hover:brightness-110"
-                        >
-                            Browse Anime
-                        </Link>
-                    </div>
+                ))}
+            </div>
+            ) : (
+            <div className="mx-auto mt-10 flex max-w-md flex-col items-center rounded-2xl border border-white/10 bg-[#151521] p-10 text-center">
+                <div className="rounded-full bg-purple-500/20 p-4">
+                    <Bookmark className="text-purple-300" size={32} />
+                </div>
+                <h2 className="mt-4 text-xl font-semibold text-white">
+                    Your watchlist is empty
+                </h2>
+                <p className="mt-2 text-sm text-zinc-400">
+                    Save anime from their detail page and they'll show up here.
+                </p>
+                <Link
+                    href="/browse"
+                    className="mt-6 rounded-full bg-linear-to-r from-amber-500 to-orange-500 px-6 py-3 font-bold text-black shadow-lg shadow-amber-500/30 transition duration-300 hover:-translate-y-1 hover:brightness-110"
+                >
+                    Browse Anime
+                </Link>
+            </div>
                 )}
-            </section>
+        </section >
         </>
     )
 }

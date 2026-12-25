@@ -23,11 +23,14 @@ export default async function Trending() {
                         Explore what's Trending right now.
                     </p>
                 </div>
-                {animeList
-                    .sort((a, b) => a.popularity - b.popularity)
-                    .map((a, i) => (
-                        <TrendingCard key={a.mal_id} anime={a} rank={i + 1} />
-                    ))}
+
+                <div className="flex flex-col gap-4 px-4 sm:px-8 pb-10">
+                    {animeList
+                        .sort((a, b) => a.popularity - b.popularity)
+                        .map((a, i) => (
+                            <TrendingCard key={a.mal_id} anime={a} rank={i + 1} />
+                        ))}
+                </div>
             </section>
         </>
     )
